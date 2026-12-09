@@ -4,8 +4,8 @@
 
 👋 Hi, I’m Jack Guo  
 📍 Based in Hangzhou, China  
-🐍 Python Enthusiast | AI Researcher  
-🧠 Focus: LLM Agents · Foundation Models · NLP · Data Mining  
+🤖 AI Researcher | PhD Student  
+🧠 Focus: Foundation Models · AI Agents · Scientific Reasoning  
 🔬 Applying AI to advance Life Sciences  
 📄 Learn more: [CV / Portfolio](https://menghaoguo.com/)  
 
